@@ -56,11 +56,11 @@
       <main id="main">
         <section id="about" aria-labelledby="about-heading">
           <h2 id="about-heading"><span aria-hidden="true">01 / </span>自己紹介</h2>
-          <p>大阪在住のフルスタックエンジニアです。<a href="https://aeon.co/">Aeon Media</a>で4年間、5名の開発チームでバックエンドの主担当を務めました。編集・制作担当者から、原稿を受け取ってから記事を公開するまでの作業の流れを聞き、CMSを刷新しました。旧CMSを使い続けられる状態でRailsのAPIとNext.jsの新画面を導入し、制作部門と操作性を確認しながら移行を進めました。</p>
+          <p>大阪在住のフルスタックエンジニアです。<a href="https://aeon.co/">Aeon Media</a>で4年間、読者向けWebサイトと社内の編集システムを開発・運用しました。バックエンドの主担当として、開発チーム、プロダクト担当者、編集部と協力し、RailsによるAPI開発、AWS環境の運用、Next.jsによる画面開発を担当しました。</p>
           <p>開発に転向する前は、IT・ネットワークサポートに従事していました。Monash Universityで2017年から2020年まで生物医学を学び、Bachelor of Biomedical Scienceを取得しています。Le Wagonでプログラミングを学ぶ受講生を支援した経験もあります。</p>
           <p>英語は母語、日本語はJLPT N2取得。大阪で居住を続けられるミドルレベル以上のフルスタック開発職を希望しています。日本国内のリモート勤務にも関心があります。</p>
           <p>趣味はランニング、ハイキング、ボルダリング、関西の街歩きです。</p>
-          <p class="stack"><span class="muted">主な技術 /</span> Ruby on Rails · AWS · GraphQL · TypeScript · React · Next.js · PostgreSQL · Terraform · Docker · GitHub Actions</p>
+          <p class="stack"><span class="muted">主な技術 /</span> Ruby on Rails · AWS · GraphQL · TypeScript · React · Next.js · PostgreSQL · Terraform · Cloudflare · Vercel · Docker · GitHub Actions</p>
         </section>
 
         <section id="experience" aria-labelledby="experience-heading">
@@ -68,11 +68,11 @@
           <article>
             <h3><a href="https://aeon.co/">Aeon Media ↗</a><span class="role">Full Stack Web Developer</span></h3>
             <p class="meta">2022年7月 - 2026年6月</p>
-            <p>画像最適化をVercelからAWSへ移行し、追加のAWS費用を含む画像関連コスト全体を約80%削減。CloudFront・Lambda・S3で画像処理基盤を構築し、SREと協力してTerraformで本番へ導入。後に編集部がCMS内で画像を切り抜けるようになりました。</p>
-            <p>30名以上の編集・制作担当者が使うCMSのバックエンド刷新を担当。既存のRailsにGraphQL APIを追加し、Next.js画面の開発にも参加しました。旧CMSと新画面を並行運用し、段階的に移行しました。</p>
-            <p>20万人以上が利用する認証基盤にパスキーと二要素認証を導入し、セッション管理を改善しました。</p>
-            <p><a href="https://aeon.co/">Aeon</a>・<a href="https://psyche.co/">Psyche</a>の記事音声化を主導。バックエンドAPIとインフラを実装し、編集者が人名などの読み方を指定できる機能をCMSに追加しました。制作・マーケティング部門と連携して音声品質を改善し、ポッドキャスト配信を進めました。</p>
-            <p>メール送信とバックグラウンド処理の滞留時に、正常なジョブを残して不正なリクエストによるジョブを取り除き、処理を復旧。再発防止のため、対象機能とメール送信サービスにレート制限を導入しました。</p>
+            <p>フルスタックのRuby on RailsアプリをGraphQL APIと独立したNext.jsフロントエンドに分離し、バックエンドの移行を主導しました。旧環境と新環境を並行稼働させ、サービスを停止せずに利用者の移行を完了しました。</p>
+            <p>画像最適化をVercelからAWS上の独自基盤に移行し、画像のデータ転送費を80%削減しました。CloudFront・Lambda・S3で処理基盤を構築し、SREと協力してTerraformで本番に導入しました。</p>
+            <p>Aeon Media全体で20万人以上が利用する認証基盤にパスキーと二要素認証を導入し、セッション管理を改善しました。</p>
+            <p><a href="https://aeon.co/">Aeon</a>・<a href="https://psyche.co/">Psyche</a>の記事音声化を主導し、バックエンドAPIとインフラを実装しました。CMS内の編集者向けツールを設計し、制作部門と読み上げ品質を改善し、マーケティング部門とポッドキャスト配信を進めました。</p>
+            <p>メールアドレス変更機能の悪用でメール送信とバックグラウンド処理が滞留した際、原因を特定し、不正なリクエストを遮断しました。正常なジョブを残して処理を復旧し、AWSのファイアウォールルールの強化、複数箇所でのレート制限、変更手順の再設計で再発防止に取り組みました。</p>
             <p class="meta">Ruby on Rails / AWS / GraphQL / TypeScript / Next.js / Terraform</p>
           </article>
           <article>

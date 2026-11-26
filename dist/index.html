@@ -57,11 +57,11 @@
       <main id="main">
         <section id="about" aria-labelledby="about-heading">
           <h2 id="about-heading"><span aria-hidden="true">01 / </span>about</h2>
-          <p>I'm a full-stack developer based in Osaka. During four years at <a href="https://aeon.co/">Aeon Media</a>, I became the primary backend developer on a five-person engineering team. I worked with editors to understand how they prepared stories for publication. Together we rolled out a new CMS in stages so they could keep publishing while we moved their tools to Rails APIs and Next.js screens.</p>
+          <p>I'm a full-stack developer based in Osaka. At <a href="https://aeon.co/">Aeon Media</a>, I spent four years building and operating public websites and internal editorial systems. As the primary backend developer, I worked with engineers, product owners and editors to build Ruby on Rails APIs, manage AWS infrastructure and develop Next.js interfaces.</p>
           <p>Before software development, I worked in IT and network support. I studied biomedical science at Monash University from 2017 to 2020 and hold a Bachelor of Biomedical Science. I also supported coding students as a teaching assistant at Le Wagon.</p>
           <p>English is my native language, and I hold JLPT N2. I'm looking for mid-level or senior full stack roles that let me continue living in Osaka, including remote work within Japan.</p>
           <p>Away from the screen: running, hiking, bouldering and exploring Kansai.</p>
-          <p class="stack"><span class="muted">tools /</span> Ruby on Rails · AWS · GraphQL · TypeScript · React · Next.js · PostgreSQL · Terraform · Docker · GitHub Actions</p>
+          <p class="stack"><span class="muted">tools /</span> Ruby on Rails · AWS · GraphQL · TypeScript · React · Next.js · PostgreSQL · Terraform · Cloudflare · Vercel · Docker · GitHub Actions</p>
         </section>
 
         <section id="experience" aria-labelledby="experience-heading">
@@ -69,11 +69,11 @@
           <article>
             <h3><a href="https://aeon.co/">Aeon Media ↗</a><span class="role">Full Stack Web Developer</span></h3>
             <p class="meta">July 2022 – June 2026</p>
-            <p>Cut overall image-related costs by about 80%, including the added AWS costs, by moving image optimisation from Vercel to AWS. Built the CloudFront, Lambda and S3 pipeline and worked with the SRE on the Terraform rollout. The pipeline later let editors crop images directly in the CMS.</p>
-            <p>Owned the backend migration of a CMS used by 30+ editors and production staff. Added GraphQL APIs to Rails and contributed to a Next.js frontend that ran alongside the legacy CMS during the rollout.</p>
-            <p>Added passkeys and two-factor authentication and improved session management for a platform serving 200,000+ users.</p>
-            <p>Led development of article narration for <a href="https://aeon.co/">Aeon</a> and <a href="https://psyche.co/">Psyche</a>. Built the backend APIs and infrastructure, added CMS pronunciation controls for editors, and worked with production and marketing on narration quality and podcast distribution.</p>
-            <p>Restored overloaded email and background job queues by removing abusive jobs while preserving unrelated work. Added rate limits to the affected feature and the outbound email service.</p>
+            <p>Led the backend migration of a full-stack Ruby on Rails app to a headless GraphQL API with a separate Next.js frontend. Migrated users without downtime.</p>
+            <p>Cut image egress costs by 80% by moving image optimisation from Vercel to a custom AWS solution. Built the CloudFront, Lambda and S3 pipeline and worked with the SRE on the Terraform rollout.</p>
+            <p>Added passkeys and two-factor authentication and improved session management across Aeon Media, serving 200,000+ users.</p>
+            <p>Led article narration for <a href="https://aeon.co/">Aeon</a> and <a href="https://psyche.co/">Psyche</a>. Built the backend APIs and infrastructure, designed CMS tools for editors, and worked with production and marketing on narration quality and podcast distribution.</p>
+            <p>Restored email and background processing after abuse of the account email-change feature flooded both queues. Blocked abusive traffic and removed the jobs it triggered while preserving legitimate work. Helped prevent recurrence with stricter AWS firewall rules, layered rate limits and a redesigned workflow.</p>
             <p class="meta">Ruby on Rails / AWS / GraphQL / TypeScript / Next.js / Terraform</p>
           </article>
           <article>
