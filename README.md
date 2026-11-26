@@ -17,7 +17,7 @@ Open `dist/index.html` directly in your browser, or serve `dist/` with any stati
 - Shared styles and behavior live in `dist/styles.css` and `dist/script.js`. `dist/language-detection.js` runs only on `/`, before the body renders. Manual choices use localStorage key `portfolio-language` and take precedence on later root visits.
 - Explicit `/en/` and `/ja/` links always show that language regardless of stored/browser preference. The top-of-page language links preserve the current section when JavaScript is enabled. Missing/blocked storage does not prevent switching.
 - Maintain matching career facts, contact links and section IDs; wording and emphasis may differ. Each page has its own title, description, canonical and language alternatives.
-- The Japanese page currently offers the English résumé, labelled 英文レジュメ. Private 履歴書 and 職務経歴書 drafts remain in the job-search workspace; do not publish personal details or unreviewed drafts.
+- The Japanese page links to the public 職務経歴書 and an English résumé labelled 英文レジュメ. The Japanese PDF uses hello@arenclissold.com. Private 履歴書 and 職務経歴書 drafts remain in the job-search workspace; do not publish personal details or unreviewed drafts.
 
 ## Site assets
 
